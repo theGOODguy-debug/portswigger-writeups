@@ -11,7 +11,8 @@ My write-ups for the [PortSwigger Web Security Academy](https://portswigger.net/
 | SQL Injection | 18 | ✅ Complete |
 | Cross-Site Scripting (XSS) | 33 | ✅ Complete |
 | Access Control | 13 | ✅ Complete |
-| **Total** | **64** | 🚀 More topics in progress |
+| Authentication | 14 | ✅ Complete |
+| **Total** | **78** | 🚀 More topics in progress |
 
 ## SQL Injection
 
@@ -94,6 +95,27 @@ Reflected (1–11), Stored (12–14), DOM-based (15–27), and advanced / sandbo
 | 12 | Multi-step process, no access control on one step | Practitioner |
 | 13 | Referer-based access control | Practitioner |
 
+## Authentication
+
+Username enumeration (1–4), brute-force / credential logic flaws (5, 9, 12, 13), 2FA (6, 8, 14), and password reset (7, 11).
+
+| # | Lab | Difficulty |
+|---|-----|-----------|
+| 1 | Username enumeration via different responses | Apprentice |
+| 2 | Username enumeration via subtly different responses | Practitioner |
+| 3 | Username enumeration via response timing | Practitioner |
+| 4 | Username enumeration via account lock | Practitioner |
+| 5 | Broken brute-force protection, IP block | Practitioner |
+| 6 | 2FA simple bypass | Apprentice |
+| 7 | Password reset broken logic | Apprentice |
+| 8 | 2FA broken logic | Practitioner |
+| 9 | Brute-forcing a stay-logged-in cookie | Practitioner |
+| 10 | Offline password cracking | Practitioner |
+| 11 | Password reset poisoning via middleware | Practitioner |
+| 12 | Password brute-force via password change | Practitioner |
+| 13 | Broken brute-force protection, multiple credentials per request | Expert |
+| 14 | 2FA bypass using a brute-force attack | Expert |
+
 ---
 
-*Tools: Kali Linux · Burp Suite · Firefox / Chrome. Each write-up ends with the correct defence for the vulnerability.*
+*Tools: Kali Linux · Burp Suite · ffuf · john · Python · Firefox / Chrome. Each write-up ends with the correct defence for the vulnerability.*
